@@ -1,0 +1,9 @@
+.container{max-width:900px;margin:40px auto;padding:0 16px;font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;color:#222}
+h1,h3{margin:0 0 12px}
+.muted{color:#666}
+.event-list{list-style:none;padding:0;margin:0}
+.event-item{border:1px solid #eee;border-radius:8px;padding:16px;margin-bottom:12px}
+.form-group{margin-bottom:12px;display:block}
+.form-group input,.form-group textarea{width:100%;padding:8px;border:1px solid #ccc;border-radius:6px}
+.btn{display:inline-block;background:#0d6efd;color:#fff;padding:8px 14px;border-radius:6px;text-decoration:none}
+.btn:hover{background:#0b5ed7}
